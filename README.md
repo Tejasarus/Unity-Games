@@ -1,17 +1,11 @@
 # Unity-Games
 Projects I created using the Unity Game Engine.
 
-----------------
+-Tree Dodge:   [Link Coming Soon]
 
-Google Play Store: https://play.google.com/store/apps/developer?id=Tejasio&hl=en_US
+-Shoo!:        [Link Coming Soon]
 
--Maze Run:     https://play.google.com/store/apps/details?id=com.Tejasio.ProductName&hl=en_US
-
--Tree Dodge:   https://play.google.com/store/apps/details?id=com.Tejasio.TreeDodge&hl=en_US
-
--Shoo!:        https://play.google.com/store/apps/details?id=com.Tejasio.Shoo&hl=en_US
-
--Maze Golf:    https://play.google.com/store/apps/details?id=com.DefaultCompany.MazeGolf&hl=en_US
+-Maze Golf:    [Link Coming Soon]
 
 ----------------
 
